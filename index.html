@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Portfolio</title>
+        <link rel="stylesheet" href="./dist/output.css" />
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+    <body>
+        <!-- HERO SECTION -->
+        <section class="bg-gray-100">
+            <a href="#"></a>
+
+            <!-- NAV -->
+            <div class="flex border-5 border-gray-200 justify-between items-center px-6 md:px-10 py-4">
+                <h1 class="font-bold text-purple-600 text-2xl md:text-3xl">Yussuf Sultan</h1>
+
+                <!-- Hamburger button (mobile only) -->
+                <button id="menu-toggle" class="md:hidden text-gray-700 focus:outline-none" aria-label="Toggle menu">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+
+                <!-- Desktop nav -->
+                <ul class="hidden md:flex gap-4">
+                    <a href="#"><li>Home</li></a>
+                    <a href="#about"><li>About</li></a>
+                    <a href="#skills"><li>Skills</li></a>
+                    <a href="#project"><li>Project</li></a>
+                    <a href="#experience"><li>Experience</li></a>
+                </ul>
+            </div>
+
+            <!-- Mobile nav dropdown -->
+            <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200 px-6 pb-4">
+                <ul class="flex flex-col gap-3 pt-3 text-sm font-medium">
+                    <a href="#" onclick="closeMobileMenu()"><li class="py-1 border-b border-gray-100">Home</li></a>
+                    <a href="#about" onclick="closeMobileMenu()"><li class="py-1 border-b border-gray-100">About</li></a>
+                    <a href="#skills" onclick="closeMobileMenu()"><li class="py-1 border-b border-gray-100">Skills</li></a>
+                    <a href="#project" onclick="closeMobileMenu()"><li class="py-1 border-b border-gray-100">Project</li></a>
+                    <a href="#experience" onclick="closeMobileMenu()"><li class="py-1">Experience</li></a>
+                </ul>
+            </div>
+
+            <!-- Hero content -->
+            <div class="flex flex-col md:flex-row gap-8 md:gap-20 px-6 md:pl-16 py-10 md:py-0 items-center md:items-start">
+                <div class="pt-0 md:pt-20 md:pl-30 flex justify-center">
+                    <img src="./john-doe.png" alt class="w-48 h-48 md:w-100 md:h-100 rounded-full md:rounded-none object-cover" />
+                </div>
+                <div class="pt-0 md:pt-45 text-center md:text-left">
+                    <h1 class="font-bold text-2xl md:text-3xl">YUSSUF SULTAN</h1>
+                    <h1 class="font-bold text-purple-600 text-2xl md:text-3xl pt-3">Full Stack Developer</h1>
+                    <p class="pt-3 max-w-sm mx-auto md:mx-0 md:w-100 text-sm md:text-base">
+                        Crafting high-performance digital experiences with React,
+                        Node.js, and MongoDB. I bridge the gap between complex
+                        backend logic and pixel-perfect frontend interfaces.
+                    </p>
+                    <div class="pt-4 flex gap-3 justify-center md:justify-start flex-wrap">
+                        <button class="bg-purple-500 rounded-lg px-5 h-9 text-white font-bold">View Projects</button>
+                        <button class="border-2 border-gray-300 px-5 h-9 rounded-lg font-bold">Contact Me</button>
+                    </div>
+                    <div class="pt-4 flex gap-4 justify-center md:justify-start text-xl">
+                        <a href="https://www.tiktok.com/@bloxxxx31?is_from_webapp=1&sender_device=pc">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                        <a href="https://api.whatsapp.com/send?phone=2349044416509&text=Hi%20HOW%20MAY%20I%20HELP%20U">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="bg-gray-100 pb-10" id="about">
+            <div class="flex flex-col md:flex-row gap-10 md:gap-40 px-6 md:pl-16 items-center md:items-start">
+                <div class="pt-10 md:pt-50 md:pl-30 flex justify-center">
+                    <img src="./coding inspo.jpg" alt class="w-full max-w-xs md:w-85 md:h-65 rounded-lg object-cover" />
+                </div>
+                <div class="pt-6 md:pt-45 text-center md:text-left">
+                    <p class="font-bold text-purple-500">ABOUT ME</p>
+                    <h1 class="pt-3 font-bold text-xl md:w-120">
+                        Engineering robust solutions with technical precision.
+                    </h1>
+                    <p class="pt-3 max-w-sm mx-auto md:mx-0 md:w-100 text-sm md:text-base">
+                        With over 5 years of professional development experience,
+                        I specialize in building scalable web and mobile applications.
+                        My approach combines clean code architecture with an obsession
+                        for user experience.
+                    </p>
+
+                    <div class="flex gap-3 justify-center md:justify-start flex-wrap">
+                        <div class="flex flex-col pt-5 gap-5">
+                            <div class="flex items-center gap-2">
+                                <i class="fa-regular fa-circle-check"></i>
+                                <p>Frontend Architecture</p>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-regular fa-circle-check"></i>
+                                <p>Mobile Native Apps</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-col pt-5 gap-5">
+                            <div class="flex items-center gap-2">
+                                <i class="fa-regular fa-circle-check"></i>
+                                <p>Backend Scalability</p>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-regular fa-circle-check"></i>
+                                <p>API Design</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 pt-5 justify-center md:justify-start flex-wrap">
+                        <div class="bg-gray-300 rounded-lg p-4 w-24 font-bold text-xl text-center">
+                            <h1 class="text-purple-500">40+</h1>
+                            <p class="text-black text-base">Projects</p>
+                        </div>
+                        <div class="bg-gray-300 rounded-lg p-4 w-24 font-bold text-xl text-center">
+                            <h1 class="text-purple-500">25+</h1>
+                            <p class="text-black text-base">Clients</p>
+                        </div>
+                        <div class="bg-gray-300 rounded-lg p-4 w-24 font-bold text-xl text-center">
+                            <h1 class="text-purple-500">05+</h1>
+                            <p class="text-black text-base">Years</p>
+                        </div>
+                        <div class="bg-gray-300 rounded-lg p-4 w-24 font-bold text-xl text-center">
+                            <h1 class="text-purple-500">12+</h1>
+                            <p class="text-black text-base">Tech</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="bg-gray-200 pt-10" id="skills">
+            <h1 class="text-purple-500 font-bold text-center pb-2">EXPERTISE</h1>
+            <p class="font-bold text-center pb-5">Technical Skillset</p>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 px-6 md:px-10 pb-10 justify-items-center">
+                <div class="bg-white w-full max-w-xs p-4 rounded-xl">
+                    <div class="bg-purple-100 w-fit p-2">
+                        <i class="fa-solid fa-laptop text-purple-900"></i>
+                    </div>
+                    <div>
+                        <p class="pt-3 font-semibold">Frontend</p>
+                        <ul class="list-disc pl-5 pt-3 text-sm">
+                            <li>HTML/CSS</li>
+                            <li>TailwindCss</li>
+                            <li>JavaScript</li>
+                            <li>React.js</li>
+                            <li>Next.js</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white w-full max-w-xs p-4 rounded-xl">
+                    <div class="bg-purple-100 w-fit p-2">
+                        <i class="fa-solid fa-laptop text-purple-900"></i>
+                    </div>
+                    <div>
+                        <p class="pt-3 font-semibold">Backend</p>
+                        <ul class="list-disc pl-5 pt-3 text-sm">
+                            <li>Node.js</li>
+                            <li>Express</li>
+                            <li>Mongo DB</li>
+                            <li>Postgres</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white w-full max-w-xs p-4 rounded-xl">
+                    <div class="bg-purple-100 w-fit p-2">
+                        <i class="fa-solid fa-laptop text-purple-900"></i>
+                    </div>
+                    <div>
+                        <p class="pt-3 font-semibold">Mobile</p>
+                        <ul class="list-disc pl-5 pt-3 text-sm">
+                            <li>React Native</li>
+                            <li>Expo</li>
+                            <li>App Store Dev</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white w-full max-w-xs p-4 rounded-xl">
+                    <div class="bg-purple-100 w-fit p-2">
+                        <i class="fa-solid fa-laptop text-purple-900"></i>
+                    </div>
+                    <div>
+                        <p class="pt-3 font-semibold">Tools</p>
+                        <ul class="list-disc pl-5 pt-3 text-sm">
+                            <li>Git/Github</li>
+                            <li>Postman</li>
+                            <li>Figma</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="bg-gray-100 pt-10 pb-6" id="project">
+            <div class="flex justify-between items-center px-6 md:px-10 pt-5 pb-2">
+                <div>
+                    <h1 class="text-purple-900 font-bold text-sm">SELECTED WORK</h1>
+                    <h1 class="font-bold text-2xl md:text-3xl">Case Studies</h1>
+                </div>
+                <div>
+                    <p class="text-sm text-purple-600 cursor-pointer">View all Projects</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-6 md:px-10 pt-5">
+                <div class="w-full bg-white rounded-lg shadow-md">
+                    <img src="./marc compton • cruel winter with you.jpg" class="w-full h-40 rounded-t-lg object-cover">
+                    <div class="p-4">
+                        <h2 class="font-bold">E-commerce Engine</h2>
+                        <p class="text-sm mt-2">Full-scale digital marketplace with Stripe integration.</p>
+                        <div class="mt-3 flex gap-2 flex-wrap">
+                            <div class="bg-gray-200 px-2 rounded text-xs">NEXT.JS</div>
+                            <div class="bg-gray-200 px-2 rounded text-xs">STRIPE</div>
+                        </div>
+                        <p class="text-purple-600 mt-4 text-sm">Case Study</p>
+                    </div>
+                </div>
+
+                <div class="w-full bg-white rounded-lg shadow-md">
+                    <img src="./Use ChatGPT to 10X Your Job Search in 2025__Here are simple prompts you… _ Ajit Kumar _ 42 comments.jpg" class="w-full h-40 rounded-t-lg object-cover">
+                    <div class="p-4">
+                        <h2 class="font-bold">Event Nexus</h2>
+                        <p class="text-sm mt-2">Real-time event tracking and ticketing platform.</p>
+                        <div class="mt-3 flex gap-2 flex-wrap">
+                            <span class="bg-gray-200 px-2 rounded text-xs">REACT</span>
+                            <div class="bg-gray-200 px-2 rounded text-xs">FIREBASE</div>
+                        </div>
+                        <p class="text-purple-600 mt-4 text-sm">Case Study</p>
+                    </div>
+                </div>
+
+                <div class="w-full bg-white rounded-lg shadow-md">
+                    <img src="./Work 💻.jpg" class="w-full h-40 rounded-t-lg object-cover">
+                    <div class="p-4">
+                        <h2 class="font-bold">EduSphere Portal</h2>
+                        <p class="text-sm mt-2">Comprehensive LMS for K-12 institutional management.</p>
+                        <div class="mt-3 flex gap-2 flex-wrap">
+                            <div class="bg-gray-200 px-2 rounded text-xs">NODE.JS</div>
+                            <div class="bg-gray-200 px-2 rounded text-xs">MONGODB</div>
+                        </div>
+                        <p class="text-purple-600 mt-4 text-sm">Case Study</p>
+                    </div>
+                </div>
+
+                <div class="w-full bg-white rounded-lg shadow-md">
+                    <img src="./Code.jpg" class="w-full h-40 rounded-t-lg object-cover">
+                    <div class="p-4">
+                        <h2 class="font-bold">Procure-Build</h2>
+                        <p class="text-sm mt-2">Supply chain optimizer for large-scale construction.</p>
+                        <div class="mt-3 flex gap-2 flex-wrap">
+                            <div class="bg-gray-200 px-2 rounded text-xs">POSTGRES</div>
+                            <div class="bg-gray-200 px-2 rounded text-xs">REACT</div>
+                        </div>
+                        <p class="text-purple-600 mt-4 text-sm">Case Study</p>
+                    </div>
+                </div>
+
+                <div class="w-full bg-white rounded-lg shadow-md">
+                    <img src="./download.jpg" class="w-full h-40 rounded-t-lg object-cover">
+                    <div class="p-4">
+                        <h2 class="font-bold">Swift Bank Mobile</h2>
+                        <p class="text-sm mt-2">Fintech application focusing on secure micro-transactions.</p>
+                        <div class="mt-3 flex gap-2 flex-wrap">
+                            <span class="bg-gray-200 px-2 rounded text-xs">REACT NATIVE</span>
+                            <div class="bg-gray-200 px-2 rounded text-xs">EXPO</div>
+                        </div>
+                        <p class="text-purple-600 mt-4 text-sm">Case Study</p>
+                    </div>
+                </div>
+
+                <div class="w-full bg-white rounded-lg shadow-md">
+                    <img src="./Work 💻.jpg" class="w-full h-40 rounded-t-lg object-cover">
+                    <div class="p-4">
+                        <h2 class="font-bold">MACHALA Portfolio</h2>
+                        <p class="text-sm mt-2">BEST PORTFOLIO EVER.</p>
+                        <div class="mt-3 flex gap-2 flex-wrap">
+                            <span class="bg-gray-200 px-2 rounded text-xs">TAILWIND</span>
+                            <span class="bg-gray-200 px-2 rounded text-xs">HTML</span>
+                        </div>
+                        <p class="text-purple-600 mt-4 text-sm">Case Study</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section class="bg-gray-100 pb-16" id="experience">
+            <div class="text-center mt-10 pt-16 px-6">
+                <span class="text-purple-500 font-bold">JOURNEY</span>
+                <h1 class="text-2xl md:text-3xl font-bold mt-2">Work Experience</h1>
+            </div>
+
+            <div class="mt-10 px-6 md:px-20 flex flex-col md:flex-row gap-8 md:gap-0">
+                <div class="flex">
+                    <div class="flex flex-col items-center">
+                        <span class="text-purple-500 text-3xl leading-none">•</span>
+                        <div class="border-l-2 flex-1 ml-px mt-1"></div>
+                    </div>
+                    <div class="ml-6 pb-8 md:pb-0 md:mr-12">
+                        <h1 class="font-bold">Freelance Full Stack Developer</h1>
+                        <span class="text-sm text-gray-500">Self-Employed</span>
+                        <div class="mt-3 text-sm">Leading end-to-end development for international startups.</div>
+                        <div class="mt-3">
+                            <span class="bg-gray-200 px-3 py-1 rounded-full text-sm">2022 - Present</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex">
+                    <div class="flex flex-col items-center">
+                        <span class="text-purple-500 text-3xl leading-none">•</span>
+                        <div class="border-l-2 flex-1 ml-px mt-1"></div>
+                    </div>
+                    <div class="ml-6 pb-8 md:pb-0 md:mr-12">
+                        <h1 class="font-bold">Full Stack Tutor</h1>
+                        <span class="text-sm text-gray-500">Tech Institute</span>
+                        <div class="mt-3 text-sm">Mentored students in modern web technologies.</div>
+                        <div class="mt-3">
+                            <span class="bg-gray-200 px-3 py-1 rounded-full text-sm">2020 - 2022</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex">
+                    <div class="flex flex-col items-center">
+                        <span class="text-purple-500 text-3xl leading-none">•</span>
+                        <div class="border-l-2 flex-1 ml-px mt-1"></div>
+                    </div>
+                    <div class="ml-6">
+                        <h1 class="font-bold">QA Tester</h1>
+                        <span class="text-sm text-gray-500">SoftSolutions Inc.</span>
+                        <div class="mt-3 text-sm">Ensuring software quality through testing strategies.</div>
+                        <div class="mt-3">
+                            <span class="bg-gray-200 px-3 py-1 rounded-full text-sm">2018 - 2020</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHAT I DO SECTION -->
+        <section class="bg-gray-100 pt-10 pb-5">
+            <p class="text-center text-purple-800 font-bold">WHAT I DO</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 px-6 md:px-10 mt-6">
+                <div class="bg-white rounded-lg p-5">
+                    <a href class="text-purple-900">
+                        <i class="fa-solid fa-globe text-xl"></i>
+                    </a>
+                    <div class="pt-4">
+                        <h2 class="font-semibold">WEB DEVELOPMENT</h2>
+                        <p class="text-sm mt-2">
+                            Scalable, responsive and SEO-optimized web applications built with the latest frameworks.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg p-5">
+                    <a href class="text-purple-900">
+                        <i class="fa-solid fa-laptop text-xl"></i>
+                    </a>
+                    <div class="pt-4">
+                        <h2 class="font-semibold">Mobile Solutions</h2>
+                        <p class="text-sm mt-2">
+                            Cross-platform mobile apps for iOS and Android that provide a native-like experience.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg p-5">
+                    <a href class="text-purple-900">
+                        <i class="fa-regular fa-star text-xl"></i>
+                    </a>
+                    <div class="pt-4">
+                        <h2 class="font-semibold">API Development</h2>
+                        <p class="text-sm mt-2">
+                            Secure, documented, and high-performance RESTful or GraphQL APIs for any application.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS SECTION -->
+        <section class="bg-gray-100 pt-10 pb-10">
+            <h2 class="text-purple-700 text-center font-bold">FEEDBACK</h2>
+            <h1 class="font-bold text-center text-2xl mt-1">Client Testimonials</h1>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 px-6 md:px-10 mt-6">
+                <div class="bg-white rounded-lg p-5">
+                    <div class="text-purple-900 text-sm">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="p-4">
+                        <p class="text-sm mt-2">
+                            "Coding is fun — you can build websites, create games, create forms etc. Technical precision and attention to detail were outstanding."
+                        </p>
+                    </div>
+                    <div class="flex gap-3 items-center px-4">
+                        <img src="./john-doe.png" alt class="w-12 h-12 rounded-lg object-cover">
+                        <div>
+                            <h1 class="font-bold">John Doe</h1>
+                            <p class="text-sm text-gray-500">STACKED CEO</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg p-5">
+                    <div class="text-purple-900 text-sm">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="p-4">
+                        <p class="text-sm mt-2">
+                            "Coding is fun — you can build websites, create games, create forms etc. Technical precision and attention to detail were outstanding."
+                        </p>
+                    </div>
+                    <div class="flex gap-3 items-center px-4">
+                        <img src="./Sarah .J.jpg" alt class="w-12 h-12 rounded-lg object-cover">
+                        <div>
+                            <h1 class="font-bold">Sarah .J</h1>
+                            <p class="text-sm text-gray-500">OWNER OF VUITTON</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg p-5">
+                    <div class="text-purple-900 text-sm">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="p-4">
+                        <p class="text-sm mt-2">
+                            "Coding is fun — you can build websites, create games, create forms etc. Technical precision and attention to detail were outstanding."
+                        </p>
+                    </div>
+                    <div class="flex gap-3 items-center px-4">
+                        <img src="./MACHALA (WIZKID).jpg" alt class="w-12 h-12 rounded-lg object-cover">
+                        <div>
+                            <h1 class="font-bold">MACHALA</h1>
+                            <p class="text-sm text-gray-500">BEST MUSICIAN</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="max-w-6xl mx-auto px-6 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <p class="text-indigo-950 text-xs font-semibold tracking-wider mb-2">GET IN TOUCH</p>
+                    <h2 class="text-2xl md:text-3xl font-bold mb-8 leading-tight">Let's build something extraordinary together.</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-full bg-indigo-100 text-indigo-950 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-sm">Email Me</p>
+                                <p class="text-sm text-gray-500 break-all">machalayussuf@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-full bg-indigo-100 text-indigo-950 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.95.33 1.88.6 2.78a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.27 1.83.47 2.78.6A2 2 0 0122 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-sm">Call Me</p>
+                                <p class="text-sm text-gray-500">+2349044416509</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-full bg-indigo-100 text-indigo-950 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-sm">Location</p>
+                                <p class="text-sm text-gray-500">Lagos, Nigeria</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="text-sm font-medium block mb-1.5">Name</label>
+                        <input type="text" placeholder="Your Name" class="w-full bg-gray-50 border border-gray-200 rounded-lg px-4 py-2.5 text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-300">
+                    </div>
+                    <div>
+                        <label class="text-sm font-medium block mb-1.5">Email</label>
+                        <input type="email" placeholder="Email Address" class="w-full bg-gray-50 border border-gray-200 rounded-lg px-4 py-2.5 text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-300">
+                    </div>
+                    <div class="col-span-2">
+                        <label class="text-sm font-medium block mb-1.5">Subject</label>
+                        <input type="text" placeholder="Project Subject" class="w-full bg-gray-50 border border-gray-200 rounded-lg px-4 py-2.5 text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-300">
+                    </div>
+                    <div class="col-span-2">
+                        <label class="text-sm font-medium block mb-1.5">Message</label>
+                        <textarea rows="5" placeholder="Your Message" class="w-full bg-gray-50 border border-gray-200 rounded-lg px-4 py-2.5 text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-indigo-300"></textarea>
+                    </div>
+                    <div class="col-span-2">
+                        <button type="button" class="bg-indigo-950 text-white px-6 py-2.5 rounded-lg text-sm font-medium hover:bg-indigo-800 transition w-full md:w-auto">Send Message</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="border-t border-gray-100 pt-14 pb-8">
+            <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
+                <div>
+                    <h3 class="text-lg font-bold text-indigo-950 mb-2">Yussuf Sultan</h3>
+                    <p class="text-sm text-gray-500 leading-relaxed max-w-xs">Building scalable digital solutions with technical precision and minimalist design.</p>
+                </div>
+                <div></div>
+                <div class="flex gap-12">
+                    <div>
+                        <h4 class="text-xs font-semibold tracking-wider text-gray-400 mb-3">LINKS</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li><a href="#" class="text-gray-600 hover:text-indigo-950">Home</a></li>
+                            <li><a href="#about" class="text-gray-600 hover:text-indigo-950">About</a></li>
+                            <li><a href="#project" class="text-gray-600 hover:text-indigo-950">Projects</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xs font-semibold tracking-wider text-gray-400 mb-3">SOCIAL</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="max-w-6xl mx-auto px-6 border-t border-gray-100 pt-6 flex flex-wrap justify-between gap-3 text-xs text-gray-500">
+                <p>© 2026 Yussuf Sultan. Built with technical precision.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-indigo-950">Privacy Policy</a>
+                    <a href="#" class="hover:text-indigo-950">Terms of Service</a>
+                </div>
+            </div>
+        </footer>
+
+        
+    </body>
+</html>
